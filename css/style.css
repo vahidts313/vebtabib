@@ -1,0 +1,108 @@
+.gradient-background {
+  background: linear-gradient(300deg, #4CAF50 , #8BC34A , #A5D6A7);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.navbar-brand,.nav-link, .nav-link.active{
+    color: white !important;
+     text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+.navbar{
+    min-height: 70px;
+    padding: 10px 0;
+}
+.dropdown-menu{
+    background-color: white;
+}
+.dropdown-item{
+    color: black;
+}
+.dropdown-item:hover{
+    background-color: #f1f1f1;
+}
+.nav-link .bi {
+    font-size: 1.2rem;
+    color: white;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.main-content{
+  background-color: #e8f5e9;
+  font-family: 'Rubik',sans-serif;
+}
+.main-content h1{
+  color: #4CAF50;
+  font-weight: 700;
+  border-bottom: 2px solid #4CAF50;
+  padding-bottom: 0.5rem;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3)
+}
+.main-content p{
+  font-weight: 400;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+}
+.main-content img{
+  max-height: 300px;
+  object-fit: cover;
+}
+.card{
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  background-color: #f8f9fa;
+  min-height: 450px;
+}
+.btn-primary{
+  background-color: #4CAF50;
+  border-color: #4CAF50;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+.btn-primary:hover{
+  background-color: #388e3c;
+}
+.card>img{
+  object-fit: cover; max-height: 200px;
+}
+.card-title{
+  color: #4CAF50;
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.card-body{
+  padding: 1.5rem;
+}
+.card-text{
+  font-size: 1rem;
+}
+.card:hover{
+  transform: translateY(-5px); transition: transform 0.3s ease;
+}
+.footer{
+  background-color: #f8f9fa !important;
+}
+footer .nav-link{
+  color: #4CAF50 !important;
+  font-size: 1rem;
+}
+footer .nav-link:hover{
+  color: #4868e5 !important;
+}
+.social-icons a { color: #4CAF50; font-size: 1.5rem; margin-right: 1rem; }
+.social-icons a:hover { color: #4868e5; transform: scale(1.2); transition: all 0.2s ease; }
+.footer-copyright { font-size: 0.9rem; color: #666; }
+.btn-category{
+  min-width: 10rem;
+  margin: 10px 5px;
+}
